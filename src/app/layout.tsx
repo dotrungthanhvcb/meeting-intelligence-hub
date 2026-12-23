@@ -1,8 +1,7 @@
 import type { Metadata } from 'next';
-import { Geist, Geist_Mono } from 'next/font/google';
+import { Be_Vietnam_Pro } from 'next/font/google';
 import AppShell from '@/components/layout/AppShell';
 import './globals.css';
-const sans = Geist({ variable: '--font-geist-sans', subsets: ['latin'] });
-const mono = Geist_Mono({ variable: '--font-geist-mono', subsets: ['latin'] });
-export const metadata: Metadata = { title: 'Meeting Intelligence Hub', description: 'Meeting intelligence prototype with fictional data' };
-export default function RootLayout({ children }: { children: React.ReactNode }) { return <html lang="en" className={`${sans.variable} ${mono.variable}`}><body><AppShell>{children}</AppShell></body></html>; }
+const font = Be_Vietnam_Pro({ subsets: ['latin','vietnamese'], weight: ['400','500','600','700'], variable: '--font-be-vietnam', display: 'swap' });
+export const metadata: Metadata = { title: 'Meeting Hub | Không gian quản trị cuộc họp', description: 'Nền tảng quản trị cuộc họp với dữ liệu mô phỏng' };
+export default function RootLayout({ children }: { children: React.ReactNode }) { return <html lang="vi" className={font.variable}><body><AppShell>{children}</AppShell></body></html>; }

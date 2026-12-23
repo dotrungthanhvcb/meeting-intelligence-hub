@@ -1,4 +1,13 @@
 @import 'tailwindcss';
-:root { color-scheme: light; }
-@theme inline { --font-sans: var(--font-geist-sans); --font-mono: var(--font-geist-mono); }
-body { margin: 0; background: #f8fafc; color: #0f172a; font-family: Arial, Helvetica, sans-serif; }
+:root { --primary:#006837; --primary-hover:#00522c; --accent:#72BF44; --surface:#FFFFFF; --canvas:#F5F7F6; --border:#E2E8E5; --ink:#1A2B23; --muted:#5A6B63; color-scheme:light; }
+@theme inline { --color-primary:var(--primary); --color-accent:var(--accent); --font-sans:var(--font-be-vietnam); }
+body { margin:0; background:var(--canvas); color:var(--ink); font-family:var(--font-be-vietnam),Arial,sans-serif; }
+button,select,input,textarea { font:inherit; }
+button:not(:disabled) { cursor:pointer; }
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible { outline:3px solid #72BF44; outline-offset:2px; }
+.vcb-card { background:#fff; border:1px solid #E2E8E5; border-radius:1rem; box-shadow:0 2px 8px rgba(0,65,30,.045); }
+.vcb-btn { background:#006837; color:white; border-radius:.7rem; padding:.7rem 1.1rem; font-weight:600; }
+.vcb-btn:hover { background:#00522c; }
+.vcb-badge-good { background:#E8F5E9; color:#006837; }
+.vcb-badge-wait { background:#FFF3D8; color:#9A6700; }
+.vcb-badge-alert { background:#FDE8E8; color:#C62828; }
